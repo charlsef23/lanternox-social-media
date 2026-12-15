@@ -1,0 +1,258 @@
+[
+ {
+  "name": "feed1",
+  "kind": "carousel",
+  "day": "2026-12-16",
+  "time": "13:00",
+  "networks": [
+   "instagram",
+   "facebook",
+   "tiktok"
+  ],
+  "files": [
+   "https://charlsef23.github.io/lanternox-social-media/w9b/feed/v2_car_1.jpg",
+   "https://charlsef23.github.io/lanternox-social-media/w9b/feed/v2_car_2.jpg",
+   "https://charlsef23.github.io/lanternox-social-media/w9b/feed/v2_car_3.jpg",
+   "https://charlsef23.github.io/lanternox-social-media/w9b/feed/v2_car_4.jpg",
+   "https://charlsef23.github.io/lanternox-social-media/w9b/feed/v2_car_5.jpg",
+   "https://charlsef23.github.io/lanternox-social-media/w9b/feed/v2_car_6.jpg",
+   "https://charlsef23.github.io/lanternox-social-media/w9b/feed/v2_car_7.jpg"
+  ],
+  "title": "Between nights",
+  "caption": "Survive the night. Then this.\nRide, the Fair, the Great Wheel, your house and your pets. What do you do first?\n\n#Lanternox #indiegame #pixelart #roguelite #mobilegames"
+ },
+ {
+  "name": "v2_st_fair",
+  "kind": "story",
+  "day": "2026-12-16",
+  "time": "18:00",
+  "networks": [
+   "instagram"
+  ],
+  "files": [
+   "https://charlsef23.github.io/lanternox-social-media/w9b/historias/v2_st_fair.mp4"
+  ],
+  "title": "",
+  "caption": ""
+ },
+ {
+  "name": "v2_r3_everything",
+  "kind": "reel",
+  "day": "2026-12-16",
+  "time": "20:00",
+  "networks": [
+   "instagram",
+   "tiktok",
+   "youtube",
+   "facebook"
+  ],
+  "files": [
+   "https://charlsef23.github.io/lanternox-social-media/w9b/reels/v2_r3_everything.mp4"
+  ],
+  "cover": "https://charlsef23.github.io/lanternox-social-media/w9b/portadas/v2_r3_everything.jpg",
+  "title": "Everything in 3.0",
+  "youtube_title": "Everything in 3.0 · Lanternox #shorts",
+  "caption": "Everything in Lanternox 3.0, in 14 seconds.\nA town, 120 houses, 12 heroes, pets, horses, nine fair games, 2000 chapters and 24 bosses. What do you try first?\n\n#Lanternox #indiegame #pixelart #roguelite #mobilegames"
+ },
+ {
+  "name": "w_st2_dark",
+  "kind": "story",
+  "day": "2026-12-17",
+  "time": "18:00",
+  "networks": [
+   "instagram"
+  ],
+  "files": [
+   "https://charlsef23.github.io/lanternox-social-media/w9b/historias/w_st2_dark.mp4"
+  ],
+  "title": "",
+  "caption": ""
+ },
+ {
+  "name": "v2_r1_no_light",
+  "kind": "reel",
+  "day": "2026-12-17",
+  "time": "20:00",
+  "networks": [
+   "instagram",
+   "tiktok",
+   "youtube",
+   "facebook"
+  ],
+  "files": [
+   "https://charlsef23.github.io/lanternox-social-media/w9b/reels/v2_r1_no_light.mp4"
+  ],
+  "cover": "https://charlsef23.github.io/lanternox-social-media/w9b/portadas/v2_r1_no_light.jpg",
+  "title": "No light",
+  "youtube_title": "No light · Lanternox #shorts",
+  "caption": "30 seconds with no light. Then the town is waiting.\nHow long would you last?\n\n#Lanternox #indiegame #pixelart #roguelite #mobilegames"
+ },
+ {
+  "name": "feed3",
+  "kind": "carousel",
+  "day": "2026-12-18",
+  "time": "13:00",
+  "networks": [
+   "instagram",
+   "facebook",
+   "tiktok"
+  ],
+  "files": [
+   "https://charlsef23.github.io/lanternox-social-media/w9b/feed/rules_car_1.jpg",
+   "https://charlsef23.github.io/lanternox-social-media/w9b/feed/rules_car_2.jpg",
+   "https://charlsef23.github.io/lanternox-social-media/w9b/feed/rules_car_3.jpg",
+   "https://charlsef23.github.io/lanternox-social-media/w9b/feed/rules_car_4.jpg",
+   "https://charlsef23.github.io/lanternox-social-media/w9b/feed/rules_car_5.jpg"
+  ],
+  "title": "3 rules of the dark",
+  "caption": "3 rules every lantern-bearer learns the hard way. Which one took you longest?\n\n#Lanternox #indiegame #pixelart #roguelite #mobilegames"
+ },
+ {
+  "name": "w_st3_boss",
+  "kind": "story",
+  "day": "2026-12-18",
+  "time": "18:00",
+  "networks": [
+   "instagram"
+  ],
+  "files": [
+   "https://charlsef23.github.io/lanternox-social-media/w9b/historias/w_st3_boss.mp4"
+  ],
+  "title": "",
+  "caption": ""
+ },
+ {
+  "name": "v2_r2_red_means_move",
+  "kind": "reel",
+  "day": "2026-12-18",
+  "time": "20:00",
+  "networks": [
+   "instagram",
+   "tiktok",
+   "youtube",
+   "facebook"
+  ],
+  "files": [
+   "https://charlsef23.github.io/lanternox-social-media/w9b/reels/v2_r2_red_means_move.mp4"
+  ],
+  "cover": "https://charlsef23.github.io/lanternox-social-media/w9b/portadas/v2_r2_red_means_move.jpg",
+  "title": "Red means move",
+  "youtube_title": "Red means move · Lanternox #shorts",
+  "caption": "Red means move.\nBeat the boss and the town is yours. Which boss gave you the most trouble?\n\n#Lanternox #indiegame #pixelart #roguelite #mobilegames"
+ },
+ {
+  "name": "w_st4_weapon",
+  "kind": "story",
+  "day": "2026-12-19",
+  "time": "18:00",
+  "networks": [
+   "instagram"
+  ],
+  "files": [
+   "https://charlsef23.github.io/lanternox-social-media/w9b/historias/w_st4_weapon.mp4"
+  ],
+  "title": "",
+  "caption": ""
+ },
+ {
+  "name": "w_r4_one_weapon",
+  "kind": "reel",
+  "day": "2026-12-19",
+  "time": "20:00",
+  "networks": [
+   "instagram",
+   "tiktok",
+   "youtube",
+   "facebook"
+  ],
+  "files": [
+   "https://charlsef23.github.io/lanternox-social-media/w9b/reels/w_r4_one_weapon.mp4"
+  ],
+  "cover": "https://charlsef23.github.io/lanternox-social-media/w9b/portadas/w_r4_one_weapon.jpg",
+  "title": "One weapon",
+  "youtube_title": "One weapon · Lanternox #shorts",
+  "caption": "One weapon. Watch it grow.\nLevel 1 to evolved in a single night. Which weapon do you always pick?\n\n#Lanternox #indiegame #pixelart #roguelite #mobilegames"
+ },
+ {
+  "name": "feed5",
+  "kind": "post",
+  "day": "2026-12-20",
+  "time": "13:00",
+  "networks": [
+   "instagram",
+   "facebook",
+   "tiktok"
+  ],
+  "files": [
+   "https://charlsef23.github.io/lanternox-social-media/w9b/feed/w_post_fair.jpg"
+  ],
+  "title": "The Fair never sleeps",
+  "caption": "The Fair never sleeps.\nNine games, the Great Wheel and prizes you keep. See you there tonight?\n\n#Lanternox #indiegame #pixelart #roguelite #mobilegames"
+ },
+ {
+  "name": "w_st5_bell",
+  "kind": "story",
+  "day": "2026-12-20",
+  "time": "18:00",
+  "networks": [
+   "instagram"
+  ],
+  "files": [
+   "https://charlsef23.github.io/lanternox-social-media/w9b/historias/w_st5_bell.mp4"
+  ],
+  "title": "",
+  "caption": ""
+ },
+ {
+  "name": "w_r5_fair",
+  "kind": "reel",
+  "day": "2026-12-20",
+  "time": "20:00",
+  "networks": [
+   "instagram",
+   "tiktok",
+   "youtube",
+   "facebook"
+  ],
+  "files": [
+   "https://charlsef23.github.io/lanternox-social-media/w9b/reels/w_r5_fair.mp4"
+  ],
+  "cover": "https://charlsef23.github.io/lanternox-social-media/w9b/portadas/w_r5_fair.jpg",
+  "title": "The Fair never sleeps",
+  "youtube_title": "The Fair never sleeps · Lanternox #shorts",
+  "caption": "Stack. Ring. Fly. Race.\nNine games at the Fair, and the Great Wheel above it all. What's your best score?\n\n#Lanternox #indiegame #pixelart #roguelite #mobilegames"
+ },
+ {
+  "name": "w_st6_hero",
+  "kind": "story",
+  "day": "2026-12-21",
+  "time": "18:00",
+  "networks": [
+   "instagram"
+  ],
+  "files": [
+   "https://charlsef23.github.io/lanternox-social-media/w9b/historias/w_st6_hero.mp4"
+  ],
+  "title": "",
+  "caption": ""
+ },
+ {
+  "name": "w_r6_house",
+  "kind": "reel",
+  "day": "2026-12-21",
+  "time": "20:00",
+  "networks": [
+   "instagram",
+   "tiktok",
+   "youtube",
+   "facebook"
+  ],
+  "files": [
+   "https://charlsef23.github.io/lanternox-social-media/w9b/reels/w_r6_house.mp4"
+  ],
+  "cover": "https://charlsef23.github.io/lanternox-social-media/w9b/portadas/w_r6_house.jpg",
+  "title": "Defend your house",
+  "youtube_title": "Defend your house · Lanternox #shorts",
+  "caption": "Your heroes. Your trophies. Your horse. Your pets.\nNow defend it. Every night.\n\n#Lanternox #indiegame #pixelart #roguelite #mobilegames"
+ }
+]
